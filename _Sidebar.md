@@ -6,9 +6,10 @@
 
 - [Introduction](introduction)
 - [User's manual](users_manual)
-  - Components
-    - Knowledge Source
-    - Reasoner
+  - [[Interfaces]]
+  - [[Components]]
+    - [[Knowledge Source]]
+    - [[Reasoner]]
     - [[Learning Problem]]
     - [[Learning Algorithm]]
   - Example Code
