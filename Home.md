@@ -1,1 +1,1 @@
-Welcome to the DL-Learner wiki!
+# DL-Learner - a tool for supervised Machine Learning in OWL and Description Logics
