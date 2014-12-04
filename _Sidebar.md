@@ -7,7 +7,6 @@
 - [Introduction](introduction)
 - [User's manual][users_manual]
 - [Installation][installation]
-- [Internationalization][internacionalization]
 - [Licenses][licenses]
 - [Researcher][publications]
 - [How to cite][citation]
