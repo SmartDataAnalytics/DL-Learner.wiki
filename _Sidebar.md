@@ -6,6 +6,13 @@
 
 - [Introduction](introduction)
 - [User's manual](users_manual)
+  - Components
+    - Knowledge Source
+    - Reasoner
+    - Learning Problem
+    - Learning Algorithm
+  - Example Code
+  - Write Your Own Algorithm
 - [Installation](installation)
 - [Licenses](licenses)
 - [Researcher](publications)
