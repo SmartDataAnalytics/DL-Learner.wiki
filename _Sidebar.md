@@ -10,7 +10,7 @@
     - Knowledge Source
     - Reasoner
     - [[Learning Problem]]
-    - Learning Algorithm
+    - [[Learning Algorithm]]
   - Example Code
   - Write Your Own Algorithm
 - [Installation](installation)
