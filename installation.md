@@ -1,4 +1,4 @@
-DL-Learner uses Maven. You can easily include it in your Maven project by adding the following to your pom.xml.
+DL-Learner uses [Maven](http://maven.apache.org/). You can easily include it in your Maven project by adding the following to your pom.xml.
 
 Include our AKSW group repository:
 ```XML
