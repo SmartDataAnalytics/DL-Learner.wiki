@@ -16,7 +16,7 @@ GP is a well-known general problem solution method, which can be adapted to clas
 
 ### Refinement 
 This is a top down refinement operator approach, which is described in \cite{alc_learning_algorithm} and based on insights in \cite{property_analysis}. Some options include:
-* target language: The standard target language of this algorithm is ALC(D)}$. However, you can change the language, i.e. you can exclude the universal quantification (∀) constructor by using `refinement.useAllConstructor = false`. Similar options exist for existential quantification (∃), negation (¬), cardinality restrictions (e.g. ≥ n), and boolean datatypes.
+* target language: The standard target language of this algorithm is ALCQ(D). However, you can change the language, i.e. you can exclude the universal quantification (∀) constructor by using `refinement.useAllConstructor = false`. Similar options exist for existential quantification (∃), negation (¬), cardinality restrictions (e.g. ≥ n), and boolean datatypes.
 * maximum execution time: If there is no perfect solution of a given problem, the algorithm can potentially run forever (in practice it will run out of memory). It is therefore often interesting to limit the execution time. You can use e.g. `refinement.maxExecutionTimeInSeconds = 100` to say that the algorithm should run for at most 100 seconds. Often, it will run slightly longer than the maximum execution time since it waits for the next internal loop of the algorithm to stop gracefully.
 
   The algorithm supports a range of further options. For instance, one can specify which classes and properties must not occur in resulting class expressions.
@@ -30,5 +30,3 @@ Currently CELOE is the best class learning algorithm available within DL-Learner
 This algorithm has EL as its target language, i.e. is specialized for this relatively simple language. There are two algorithms: 
 * *el* learns EL concepts
 * *disjunctiveEL* learns disjunctions of EL concepts.
-
-<font color="red">This text is red</font>
