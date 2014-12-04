@@ -1,4 +1,4 @@
-DL-Learner is Open Source and licensed under the GNU General Public License 3.
+DL-Learner is Open Source and licensed under the [Gnu General Public License 3](http://www.gnu.org/copyleft/gpl.html)
 (Copyright (c) 2007-2014, Jens Lehmann).
 
 DL-Learner uses several other libraries. An incomplete list is as follows:
