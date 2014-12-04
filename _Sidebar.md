@@ -1,10 +1,10 @@
-**[Home]**
+**[[Home]]**
 
 ---
 
 **Project** 
 
-- [Introduction][introduction]
+- [Introduction](introduction)
 - [User's manual][users_manual]
 - [Installation][installation]
 - [Internationalization][internacionalization]
