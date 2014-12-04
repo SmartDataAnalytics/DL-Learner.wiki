@@ -4,7 +4,7 @@ Include our AKSW group repository:
 ```XML
 <repository>
    <id>snapshot.maven.aksw</id>
-   <url>http://prod1.aksw.org:8081/archiva/repository/snapshots/</url>
+   <url>http://maven.aksw.org/archiva/repository/snapshots/</url>
 </repository>
 ```
 
