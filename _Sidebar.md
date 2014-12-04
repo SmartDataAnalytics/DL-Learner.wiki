@@ -9,7 +9,7 @@
   - Components
     - Knowledge Source
     - Reasoner
-    - Learning Problem
+    - [[Learning Problem]]
     - Learning Algorithm
   - Example Code
   - Write Your Own Algorithm
