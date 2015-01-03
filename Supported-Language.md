@@ -1,4 +1,6 @@
-## Description Logic: ALCQO
+## OWL Axioms
+
+## OWL Class Expressions
 
 In OWL 2, classes and property expressions are used to construct class expressions, sometimes also called descriptions, and, in the description logic literature, complex concepts. Class expressions represent sets of individuals by formally specifying conditions on the individuals' properties; individuals satisfying these conditions are said to be instances of the respective class expressions.
 
