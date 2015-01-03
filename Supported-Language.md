@@ -15,7 +15,7 @@ DL-Learner supports the generation of class expressions based by using the follo
 |cardinality restriction |&ge;n, &le;n, =n  | [owl:minCardinality](http://www.w3.org/TR/owl2-syntax/#Minimum_Cardinality), [owl:maxCardinality](http://www.w3.org/TR/owl2-syntax/#Maximum_Cardinality), [owl:cardinality](http://www.w3.org/TR/owl2-syntax/#Exact_Cardinality)|
 
 ## Supported datatypes: 
-Based on the [OWL 2 datatype map](http://www.w3.org/TR/owl2-syntax/#Datatype_Maps) provides the following datatypes for the representation of real numbers, decimal numbers, and integers are supported:
+Based on the [OWL 2 datatype map](http://www.w3.org/TR/owl2-syntax/#Datatype_Maps) the following datatypes for the representation of real numbers, decimal numbers, and integers are supported:
 
 * owl:real
 * owl:rational
