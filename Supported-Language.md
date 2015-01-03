@@ -12,7 +12,7 @@ DL-Learner supports the generation of class expressions based by using the follo
 | existential restriction  | &exist;  | [owl:someValuesFrom](http://www.w3.org/TR/owl2-syntax/#Existential_Quantification)  |
 | universal restriction | &forall;  | [owl:allValuesFrom](http://www.w3.org/TR/owl2-syntax/#Universal_Quantification)  |
 | value restriction  | {a}  | [owl:hasValue](http://www.w3.org/TR/owl2-syntax/#Individual_Value_Restriction)  |
-|cardinality restriction |&ge;, &le;, =  | [owl:minCardinality](http://www.w3.org/TR/owl2-syntax/#Minimum_Cardinality), [owl:maxCardinality](http://www.w3.org/TR/owl2-syntax/#Maximum_Cardinality), [owl:cardinality](http://www.w3.org/TR/owl2-syntax/#Exact_Cardinality)|
+|cardinality restriction |&ge;n, &le;n, =n  | [owl:minCardinality](http://www.w3.org/TR/owl2-syntax/#Minimum_Cardinality), [owl:maxCardinality](http://www.w3.org/TR/owl2-syntax/#Maximum_Cardinality), [owl:cardinality](http://www.w3.org/TR/owl2-syntax/#Exact_Cardinality)|
 
 ## Supported datatypes: 
 Based on the [OWL 2 datatype map](http://www.w3.org/TR/owl2-syntax/#Datatype_Maps) provides the following datatypes for the representation of real numbers, decimal numbers, and integers are supported:
