@@ -7,7 +7,7 @@ In OWL 2, classes and property expressions are used to construct class expressio
 DL-Learner supports the generation of class expressions based by using the following language constructs: 
 
 |   | DL Syntax  | OWL 2 |
-|---|---|---|
+|---|:---:|---|
 | conjunction |&#8851;  | [owl:intersectionOf](http://www.w3.org/TR/owl2-syntax/#Intersection_of_Class_Expressions) |
 | disjunction | &#8852;  | [owl:unionOf](http://www.w3.org/TR/owl2-syntax/#Union_of_Class_Expressions) |
 | negation | &not;   |[owl:complementOf](http://www.w3.org/TR/owl2-syntax/#Complement_of_Class_Expressions) |
