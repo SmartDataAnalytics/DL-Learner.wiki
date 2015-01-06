@@ -36,4 +36,4 @@ Based on the [OWL 2 datatype map](http://www.w3.org/TR/owl2-syntax/#Datatype_Map
 * xsd:unsignedShort
 * xsd:unsignedByte
 
-Additionally, 
+Additionally, a preliminary support for date literals is planned. 
