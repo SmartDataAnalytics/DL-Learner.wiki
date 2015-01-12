@@ -1,5 +1,5 @@
 # DL-Learner - a tool for supervised Machine Learning in OWL and Description Logics
-
+The DL-Learner is a framework for machine learning in Description Logics (DLs). The goal of DL-Learner is to solve supervised learning tasks and support knowledge engineers in constructing knowledge and learning about the data they created. It allows, among others, to learn class expression in OWL ontologies from examples. It extends Inductive Logic Programming to Descriptions Logics and the Semantic Web. 
 
 ## Acknowledgements
 
