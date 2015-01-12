@@ -5,7 +5,9 @@ The DL-Learner is a framework for machine learning in Description Logics (DLs). 
 
 ### The DL-Learner development is supported by:
 
-####YourKit
+
+![YourKit Profiler](http://www.yourkit.com/images/yklogo.png)
+
 Free licenses were kindly provided to the DL-Learner developers.
 YourKit supports open source projects with its full-featured Java Profiler.
 YourKit, LLC is the creator of <a href="http://www.yourkit.com/java/profiler/index.jsp">YourKit Java Profiler</a>
